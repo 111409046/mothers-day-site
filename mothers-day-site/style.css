@@ -1,0 +1,11 @@
+.hero{
+  height: 500px;
+  background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
+.card img{
+  height: 300px;
+  object-fit: cover;
+}
